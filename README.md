@@ -5,6 +5,7 @@
 ![Release](https://img.shields.io/github/v/release/WavierPigeon261/fitgirl-rar-files-inspector?color=blue&style=flat-square)
 ![License](https://img.shields.io/github/license/WavierPigeon261/fitgirl-rar-files-inspector?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey?style=flat-square)
+![Build Status](https://img.shields.io/github/actions/workflow/status/WavierPigeon261/fitgirl-rar-files-inspector/build-release.yml)
 
 </div>
 
