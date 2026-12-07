@@ -1,15 +1,19 @@
 <div align="center">
 
-# FitGirl RAR Files Inspector 
+# PartCheck
 
-![Release](https://img.shields.io/github/v/release/WavierPigeon261/fitgirl-rar-files-inspector?color=blue&style=flat-square)
-![License](https://img.shields.io/github/license/WavierPigeon261/fitgirl-rar-files-inspector?style=flat-square)
+**Verify multi-part RAR archives before you extract them.**
+
+![Release](https://img.shields.io/github/v/release/WavierPigeon261/partcheck?color=blue&style=flat-square)
+![License](https://img.shields.io/github/license/WavierPigeon261/partcheck?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey?style=flat-square)
-![Build Status](https://img.shields.io/github/actions/workflow/status/WavierPigeon261/fitgirl-rar-files-inspector/build-release.yml)
+![Build Status](https://img.shields.io/github/actions/workflow/status/WavierPigeon261/partcheck/build-release.yml)
+
+[Website](https://wavierpigeon261.github.io/partcheck/) · [Download](https://github.com/WavierPigeon261/partcheck/releases/latest)
 
 </div>
 
-**FitGirl RAR Files Inspector** is a lightweight, high-performance Windows desktop utility built to verify downloaded files and completeness of multi-part RAR archives (`.part01.rar`, `.part02.rar`, etc.) of FitGirl Repacks prior to extraction.
+**PartCheck** is a lightweight, high-performance Windows desktop utility that checks downloaded multi-part RAR archives (`.part01.rar`, `.part02.rar`, etc.) for missing, misnumbered or incomplete parts before extraction.
 
 It helps prevent common extraction headaches, corrupt archive errors, and long-path `Unarc.dll` failures before you waste time running installers.
 
@@ -34,7 +38,7 @@ It helps prevent common extraction headaches, corrupt archive errors, and long-p
 ### Quick Start (Pre-compiled Binary)
 
 1. Head over to the **[Releases](../../releases)** page.
-2. Download `fitgirl-rar-files-inspector.exe`.
+2. Download `partcheck.exe`.
 3. Launch the application (no installation required).
 4. Drag and drop your downloaded game folder into the application and click **Start Verification**.
 
@@ -42,21 +46,22 @@ It helps prevent common extraction headaches, corrupt archive errors, and long-p
 
 ## 🏗️ Building from Source
 
-You can easily compile the executable locally on any Windows machine using the native C# compiler (`csc.exe`) without needing Visual Studio.
+You can compile the executable locally on any Windows machine with the built-in .NET Framework C# compiler (`csc.exe`), without Visual Studio.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/WavierPigeon261/fitgirl-rar-files-inspector.git
-   cd fitgirl-rar-files-inspector
-2. Compile using the .NET Framework C# compiler:
-   ```cmd
-   csc.exe /target:winexe /out:fitgirl-rar-files-inspector.exe MainForm.cs
+   git clone https://github.com/WavierPigeon261/partcheck.git
+   cd partcheck
    ```
-3. The compiled binary fitgirl-rar-files-inspector.exe will be generated in the root directory.
+2. Run the build script, which generates the C# source and compiles it:
+   ```cmd
+   setup_project.bat
+   ```
+3. `partcheck.exe` is created in the repository folder.
 
 ## ⚖️ Disclaimer
 
-> **FitGirl RAR Files Inspector** is an independent open-source diagnostic utility and is not affiliated with, endorsed by, or connected to FitGirl Repacks or any game publisher. 
+> **PartCheck** is an independent open-source diagnostic utility.
 > 
-> This tool does not host, store, or distribute any copyrighted files or content. It operates exclusively as a local file-structure analysis tool. This software is provided "as is" under the MIT License, without warranty of any kind.
+> This tool does not host, store, or distribute any files or content. It operates exclusively as a local file-structure analysis tool. This software is provided "as is" under the MIT License, without warranty of any kind.
 > 

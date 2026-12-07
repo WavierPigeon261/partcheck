@@ -1,4 +1,4 @@
-name: Build and Release FitGirl RAR Files Inspector
+name: Build and Release PartCheck
 
 on:
   push:
@@ -25,7 +25,7 @@ jobs:
       - name: Verify Executable Creation
         shell: powershell
         run: |
-          if (Test-Path "fitgirl-rar-files-inspector.exe") {
+          if (Test-Path "partcheck.exe") {
               Write-Host "Executable compiled successfully!"
           } else {
               Write-Host "Error: Executable missing!"
@@ -36,7 +36,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
-          files: fitgirl-rar-files-inspector.exe
+          files: partcheck.exe
           name: Release ${{ github.ref_name }}
           draft: false
           prerelease: false

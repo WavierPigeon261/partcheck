@@ -1,5 +1,5 @@
 # =========================================================
-# Native C# Project Generator for FitGirl RAR Files Inspector
+# Native C# Project Generator for PartCheck
 # =========================================================
 
 $targetDir = $PSScriptRoot
@@ -16,7 +16,7 @@ using System.Text.RegularExpressions;
 using System.Windows.Forms;
 using System.Diagnostics;
 
-namespace FitGirlRARInspector
+namespace PartCheck
 {
     public class MainForm : Form
     {
@@ -50,7 +50,7 @@ namespace FitGirlRARInspector
 
         private void InitializeComponent()
         {
-            this.Text = "FitGirl RAR Files Inspector";
+            this.Text = "PartCheck";
             this.ClientSize = new Size(780, 720);
             this.MinimumSize = new Size(680, 620);
             this.StartPosition = FormStartPosition.CenterScreen;
@@ -115,7 +115,7 @@ namespace FitGirlRARInspector
             // Header Title
             labelTitle = new Label
             {
-                Text = "FitGirl RAR Files Inspector",
+                Text = "PartCheck",
                 Font = new Font("Segoe UI Semibold", 16, FontStyle.Bold),
                 Location = new Point(15, 10),
                 AutoSize = true
@@ -235,7 +235,7 @@ namespace FitGirlRARInspector
             // Disclaimer Footer
             lblDisclaimer = new Label
             {
-                Text = "Disclaimer: FitGirl RAR Files Inspector is an independent open-source diagnostic utility and is not affiliated with, endorsed by, or connected to FitGirl Repacks or any game publisher. This tool does not host or distribute copyrighted files.",
+                Text = "Disclaimer: PartCheck is an independent open-source diagnostic utility. It does not host, store, or distribute any files or content.",
                 Font = new Font("Segoe UI", 8f, FontStyle.Italic),
                 Location = new Point(17, 590),
                 Size = new Size(708, 35),
@@ -516,10 +516,10 @@ if (-not $csc) {
     exit
 }
 
-# Output file name: fitgirl-rar-files-inspector.exe
-$outputExe = "$targetDir\fitgirl-rar-files-inspector.exe"
+# Output file name: partcheck.exe
+$outputExe = "$targetDir\partcheck.exe"
 
-Write-Host "Compiling FitGirl RAR Files Inspector..." -ForegroundColor Cyan
+Write-Host "Compiling PartCheck..." -ForegroundColor Cyan
 
 # Compile C# WinForms EXE
 Start-Process -FilePath $csc -ArgumentList "/target:winexe", "/r:System.Windows.Forms.dll", "/r:System.Drawing.dll", "/r:System.Data.dll", "/out:`"$outputExe`"", "`"$csPath`"" -Wait -NoNewWindow
